@@ -102,7 +102,11 @@ footer {
 
 /* Header */
 header {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    align-items: center;
     padding: 15px;
+    background-color: #f5eef8;
 }
 
 header img {
@@ -111,14 +115,23 @@ header img {
 }
 
 nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
     padding: 10px;
 }
 
 nav a {
-    color: var(--primary-color);
+    color: #4b145b;
     display: block;
-    padding: 3px;
+    padding: 10px;
     text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #4b145b;
+    color: white;
 }
 
 /* Hero section */
