@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WDD130, Building a rafting site with html and css. This website uses a lot element and it is a good way to learn to build web pages. Welcome to the Contact page.">
+    <meta name="author" content="Favour Nya">
+    <title>Contact Us Fiona's Rafting Company</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/rafting_logo.png" alt="logo of rafting site">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    <main>
+        <section class="company-info">
+            <h1>Fiona's Rafting Company</h1>
+            <p>22, EtokAkpan Street</p>
+            <p>Ikot Ekpene, Akwa Ibom State</p>
+            <p>+234 000 000 0000</p>
+            <p>fnya@byupathway.edu</p>
+        </section>
+
+        <div class="contact-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3973.511735516115!2d7.7139541000000005!3d5.181918800000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1042b20984900eef%3A0x3467adb16ddd997!2sEtokakpan%20Rd%2C%20Ikot%20Ekpene%20530101%2C%20Akwa%20Ibom!5e0!3m2!1sen!2sng!4v1795993403457!5m2!1sen!2sng" width="400" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <label for="fullname">Name: </label>
+                    <input type="text" id="fullname" placeholder="Enter your name:" required>
+                </div>
+                <div class="form-row">
+                    <label for="email">Email: </label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email">
+                </div>
+                <fieldset class="message-purpose">
+                    <legend>Message Purpose</legend>
+                    <div class="radio-row">
+                        <input type="radio" id="general" name="purpose" value="general" required>
+                        <label for="general">General inquiry</label>
+                    </div>
+                    <div class="radio-row">
+                        <input type="radio" id="reservation" name="purpose" value="reservation">
+                        <label for="reservation">Reservation Question</label>
+                    </div>
+                    <div class="radio-row">
+                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                        <label for="suggestion">Website Suggestion</label>
+                    </div>
+                </fieldset>
+                <div class="message-box">
+                    <label for="message">Message</label>
+
+                    <textarea id="message" name="message" rows="5" placeholder="Enter your message" required></textarea>
+                </div>
+                <div class="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">
+                        Please subscribe me to the monthly newsletter
+                    </label>
+                </div>
+                <button type="submit">Get in Touch!</button>
+            </form>
+
+        </div>
+        <section class="employees">
+            <h2>We Are Here to Serve You</h2>
+
+            <div class="employee-gallery">
+                <figure>
+                    <img src="images/employee1.png" alt="Customer Service Manager">
+                    <figcaption>Jimin hyung - Customer Service Manager</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee2.png" alt="Reservation Manager">
+                    <figcaption>Favour Smith - Reservation Manager</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee3.png" alt="Rafting Instructor">
+                    <figcaption>Jungkook Jeong - Rafting Instructor</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; Fiona's Rafting Company | 2026</p>
+        <nav class="socialmedia">
+            <a href="https://tiktok.com">
+                <img src="images/tiktok_under_125kb.jpg" alt="Tiktok">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="instagram">
+            </a>
+            <a href="https://whatsapp.com">
+                <img src="images/whatsapp.svg" alt="link to whatsapp">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
